@@ -38,7 +38,7 @@ else:
          "<p class=\"sub\">מחברים את הקטעים, משדרגים עם Omni, מוזיקה וטקסט, ומייצאים סרטון מוכן.</p>")
 # השער: סרטון הקלאפר (media/שער.mp4), והתמונה הראשונה שלו (media/שער.jpg) מאחוריו עד שהוא נטען.
 # הסרטון מתנגן פעם אחת בכל כניסה לשקף הפתיחה.
-HERO_HTML = ('<div class="pic" style="background-image:url(' + HERO + ')"><video src="media/שער.mp4" autoplay muted playsinline></video></div>' if PART == '1'
+HERO_HTML = ('<div class="pic" style="background-image:url(' + HERO + ')"><video src="media/שער.mp4" autoplay muted loop playsinline></video></div>' if PART == '1'
              # מפגש 2: הילדה מחבקת את הלוגו של Vids
              else '<div class="pic" style="background-image:url(media/ילדה%20מחבקת%20אייקון%20וידאו%20בשקיעה.png);background-position:center 30%"></div>')
 html, n = re.subn(r'<div class="pic" style="background-image:url\(data:image/jpeg;base64,[^)]*\)"></div>',
