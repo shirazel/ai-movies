@@ -443,8 +443,8 @@ var SLIDES = [
  {kind:'hero', hint:'פתיחה'},
 
  {kind:'agenda', cls:'soft', hint:'סדר היום', eyebrow:'על סדר היום', title:'מה נעשה היום',
-  grid:[['01','סיור ב-Vids'],['02','קרדיטים'],['03','סרגל הכלים'],['04','מה שלמדנו, ב-Vids'],['05','עריכה עם Omni'],['06','עריכת סרטון שצילמתם'],
-        ['07','מחברים את הקטעים'],['08','מוזיקה'],['09','אפקטים'],['10','כתוביות'],['11','שיתוף וייצוא'],['12','עוד כלים ב-Vids'],['13','עריכה בקלוד']]},
+  grid:[['01','סיור ב-Vids'],['02','קרדיטים'],['03','סרגל הכלים'],['04','מה שלמדנו, ב-Vids'],['05','עריכה עם Omni'],['06','אווטאר מדבר'],['07','עריכת סרטון שצילמתם'],
+        ['08','מחברים את הקטעים'],['09','מוזיקה'],['10','אפקטים'],['11','כתוביות'],['12','שיתוף וייצוא'],['13','עוד כלים ב-Vids'],['14','עריכה בקלוד']]},
 
  {kind:'moment', cls:'teal', hint:'מפגש 2', title:'<div style="font-size:44px;font-weight:800;color:var(--lm-blue-deep);margin-bottom:10px">מפגש 2</div>מקטעים <span class="mark">לסרטון</span>',
   beats:[['1','מכירים את Vids'],['2','עורכים את הסרטון'],['3','עוד דרכים ליצור']]},
@@ -485,50 +485,55 @@ var SLIDES = [
          'מוסיפים תמונות רפרנס או אווטאר',
          'ניתן להאריך קטע שנוצר ב-AI ולהוסיף פעולה']},
 
- {kind:'stepvid', hint:'עריכת סרטון שצילמתם', num:'06', eyebrow:'שלב שישי', title:'עריכת סרטון <span class="mark">שצילמתם</span>',
+ {kind:'stepvid', img:'תמונות-דוגמאות/vids-avatar.png', hint:'אווטאר מדבר', num:'06', eyebrow:'שלב שישי', title:'אווטאר <span class="mark">מדבר</span>',
+  steps:['פותחים את Omni, בלשונית יצירה',
+         'מוסיפים תמונה של הדמות, ואם רוצים עוד תמונות',
+         'כותבים מה הדמות עושה ומה היא אומרת, ומתייגים את התמונות עם @',
+         'בוחרים אורך ושולחים']},
+
+ {kind:'stepvid', hint:'עריכת סרטון שצילמתם', num:'07', eyebrow:'שלב שביעי', title:'עריכת סרטון <span class="mark">שצילמתם</span>',
   steps:['צילמתי את עצמי בטלפון.',
          'העליתי את הסרטון ל-Google Vids, וחתכתי אותו ל-10 שניות, או לפי הקטע שרציתי לערוך.',
          'הוספתי סרטונים נוספים, והשתמשתי בסאונד של הסרטון המקורי, שחילצתי בעזרת תוכנה אחרת.'],
   video:'https://www.youtube.com/embed/ArUoxgvQrwM?rel=0',
   editUrl:'https://docs.google.com/videos/d/1SWsJ7YmE0iFAzgnhD8DLiIXLI6qU-cV7BiX0RgHVkBY/edit?scene=id.g168703e7_0_26#scene=id.g168703e7_0_26'},
 
- {kind:'checks', hint:'מחברים את הקטעים', num:'07', eyebrow:'שלב שביעי', title:'מחברים <span class="mark">את הקטעים</span>',
+ {kind:'checks', hint:'מחברים את הקטעים', num:'08', eyebrow:'שלב שמיני', title:'מחברים <span class="mark">את הקטעים</span>',
   items:['מעלים את הקטעים מ-Flow ומ-Canva',
          'מסדרים את הקטעים לפי הסטוריבורד',
          'חותכים ומתאימים את אורך הקטעים',
          'שילוב בין תמונות, סרטונים וטקסט']},
 
- {kind:'checks', hint:'מוזיקה', num:'08', eyebrow:'שלב שמיני', title:'<span class="mark">מוזיקה</span>',
+ {kind:'checks', hint:'מוזיקה', num:'09', eyebrow:'שלב תשיעי', title:'<span class="mark">מוזיקה</span>',
   items:['מוזיקת רקע מתוך הספרייה המובנית בכלי',
          'יצירת מוזיקה עם AI: כותבים איזו מוזיקה רוצים, בוחרים אורך, ואפשר גם בלי מילים',
          'שליטה בעוצמה, כך שהמוזיקה לא תכסה על הקריינות',
          'התאמת אורך המוזיקה לאורך הסרטון']},
 
- {kind:'checks', hint:'אפקטים', num:'09', eyebrow:'שלב תשיעי', title:'הוספת <span class="mark">אפקטים</span>',
+ {kind:'checks', hint:'אפקטים', num:'10', eyebrow:'שלב עשירי', title:'הוספת <span class="mark">אפקטים</span>',
   items:['מעברים בין הסצנות',
          'הנפשה של טקסטים ואלמנטים',
          'אפקטים קוליים קצרים להדגשת רגעים ומעברים',
          'כותרות, צורות ורקעים על המסך']},
 
- {kind:'checks', hint:'כתוביות', num:'10', eyebrow:'שלב עשירי', title:'<span class="mark">כתוביות</span>',
+ {kind:'checks', hint:'כתוביות', num:'11', eyebrow:'שלב אחד עשר', title:'<span class="mark">כתוביות</span>',
   items:['יצירת כתוביות אוטומטית מתוך הקריינות',
          'עריכת הטקסט ותיקון מילים שזוהו לא נכון',
          'התאמת העיצוב והמיקום של הכתוביות',
          'חשוב במיוחד לצפייה ברשתות, שם רוב הצפיות הן בלי סאונד']},
 
- {kind:'checks', hint:'שיתוף וייצוא', num:'11', eyebrow:'שלב אחד עשר', title:'שיתוף <span class="mark">וייצוא</span>',
+ {kind:'checks', hint:'שיתוף וייצוא', num:'12', eyebrow:'שלב שנים עשר', title:'שיתוף <span class="mark">וייצוא</span>',
   items:['שיתוף בקישור, עם הרשאות צפייה או עריכה, כמו ב-Google Docs',
          'עבודה משותפת והערות בתוך הסרטון',
          'הורדה כקובץ וידאו (MP4)',
          'העלאה ליוטיוב, לאתר או לרשתות']},
 
- {kind:'cards', cols:2, hint:'עוד כלים ב-Vids', num:'12', eyebrow:'אם יש זמן', title:'עוד כלים <span class="mark">ב-Vids</span>',
+ {kind:'cards', cols:3, hint:'עוד כלים ב-Vids', num:'13', eyebrow:'אם יש זמן', title:'עוד כלים <span class="mark">ב-Vids</span>',
   items:[{h:'טמפלטים',p:'מתחילים מתבנית מעוצבת, וממלאים אותה בתוכן שלכם.'},
          {h:'הקלטת מסך',p:'מקליטים מסך, מצלמה או שניהם, עם טלפרומפטר בעברית.'},
-         {h:'הנפשת מצגות',p:'הופכים מצגת Google Slides לסרטון, כל שקף לסצנה.'},
-         {h:'אווטאר',p:'בוחרים דמות, כותבים טקסט בעברית, והיא מדברת אותו. עד דקה לכל קטע.'}]},
+         {h:'הנפשת מצגות',p:'הופכים מצגת Google Slides לסרטון, כל שקף לסצנה.'}]},
 
- {kind:'prompt', hint:'עריכה בקלוד', num:'13', eyebrow:'עוד דרך לערוך', title:'עריכה <span class="mark">בקלוד</span>',
+ {kind:'prompt', hint:'עריכה בקלוד', num:'14', eyebrow:'עוד דרך לערוך', title:'עריכה <span class="mark">בקלוד</span>',
   label:'הפרומפט לעריכה', code:P_EDIT,
   steps:['פותחים את Claude',
          'מצרפים את התמונה של זוויות הצילום',
@@ -649,7 +654,7 @@ R.guide=function(s){return head(s)+'<p class="lede">'+s.howto+'</p><div class="g
   GUIDE.map(function(g,i){return '<button type="button" class="gd-z" style="'+g.z+'" data-g="'+i+'"></button>'}).join('')+
   GUIDE.map(function(g,i){return '<div class="gd-pop" data-p="'+i+'" style="'+g.pop+'"><span class="gd-tag'+(g.isNew?' new':'')+'">'+g.tag+'</span><h4>'+g.title+'</h4><p>'+g.text+'</p></div>'}).join('')+'</div>'};
 R.stepvid=function(s){return head(s)+'<div class="sv"><ol class="steps">'+s.steps.map(function(i){return '<li><div>'+i+'</div></li>'}).join('')+'</ol>'+
-  '<div class="sv-v"><iframe src="'+s.video+'" allowfullscreen allow="fullscreen" loading="lazy"></iframe>'+(s.editUrl?'<a class="sv-link" href="'+s.editUrl+'" target="_blank" rel="noopener">לצפייה בעריכה ב-Vids</a>':'')+'</div></div>'};
+  '<div class="sv-v">'+(s.img?'<img class="zoomable" src="'+s.img+'" alt="" style="display:block;width:100%;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.15);cursor:zoom-in">':'<iframe src="'+s.video+'" allowfullscreen allow="fullscreen" loading="lazy"></iframe>')+(s.editUrl?'<a class="sv-link" href="'+s.editUrl+'" target="_blank" rel="noopener">לצפייה בעריכה ב-Vids</a>':'')+'</div></div>'};
 R.credits=function(s){return head(s)+lede(s)+'<table class="cred"><tr><th></th>'+s.columns.map(function(c){return '<th><b>'+c[0]+'</b><small>'+c[1]+'</small></th>'}).join('')+'</tr>'+
   s.rows.map(function(r){return '<tr><th>'+r[0]+'</th>'+r[1].map(function(v){return '<td>'+v+'</td>'}).join('')+'</tr>'}).join('')+'</table><p class="cred-foot">'+s.foot+'</p>'};
 var CLS = {hero:'hero', about:'about', moment:'big-moment'};

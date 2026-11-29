@@ -147,7 +147,7 @@ swap('var CLS = {', '''R.guide=function(s){return head(s)+'<p class="lede">'+s.h
   GUIDE.map(function(g,i){return '<button type="button" class="gd-z" style="'+g.z+'" data-g="'+i+'"></button>'}).join('')+
   GUIDE.map(function(g,i){return '<div class="gd-pop" data-p="'+i+'" style="'+g.pop+'"><span class="gd-tag'+(g.isNew?' new':'')+'">'+g.tag+'</span><h4>'+g.title+'</h4><p>'+g.text+'</p></div>'}).join('')+'</div>'};
 R.stepvid=function(s){return head(s)+'<div class="sv"><ol class="steps">'+s.steps.map(function(i){return '<li><div>'+i+'</div></li>'}).join('')+'</ol>'+
-  '<div class="sv-v"><iframe src="'+s.video+'" allowfullscreen allow="fullscreen" loading="lazy"></iframe>'+(s.editUrl?'<a class="sv-link" href="'+s.editUrl+'" target="_blank" rel="noopener">לצפייה בעריכה ב-Vids</a>':'')+'</div></div>'};
+  '<div class="sv-v">'+(s.img?'<img class="zoomable" src="'+s.img+'" alt="" style="display:block;width:100%;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.15);cursor:zoom-in">':'<iframe src="'+s.video+'" allowfullscreen allow="fullscreen" loading="lazy"></iframe>')+(s.editUrl?'<a class="sv-link" href="'+s.editUrl+'" target="_blank" rel="noopener">לצפייה בעריכה ב-Vids</a>':'')+'</div></div>'};
 R.credits=function(s){return head(s)+lede(s)+'<table class="cred"><tr><th></th>'+s.columns.map(function(c){return '<th><b>'+c[0]+'</b><small>'+c[1]+'</small></th>'}).join('')+'</tr>'+
   s.rows.map(function(r){return '<tr><th>'+r[0]+'</th>'+r[1].map(function(v){return '<td>'+v+'</td>'}).join('')+'</tr>'}).join('')+'</table><p class="cred-foot">'+s.foot+'</p>'};
 var CLS = {''') if PART == '2' else None
