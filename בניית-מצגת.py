@@ -205,6 +205,10 @@ document.addEventListener('click',function(e){
 </body>''')
 
 
+# רשימות סימון בכתב גדול גם במפגש 1 (כמו במפגש 2)
+if PART == '1':
+    swap('</style>', '.checks li{font-size:54px;margin-bottom:14px}\n</style>')
+
 # כפתור פדלט קבוע בסרגל התחתון, עם חללית קטנה. לחיצה פותחת את הפדלט.
 PADLET = 'https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s'
 ROCKET = ('<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
