@@ -146,7 +146,7 @@ swap("<p class=\"lede\">יום שני, 23.11, 20:00. מגיליון לפוסטר
 PROJECTS = 'https://sites.google.com/manhischools.org.il/tikshuv-yerushalmi/%D7%91%D7%99%D7%AA/%D7%9E%D7%99%D7%96%D7%9E%D7%99%D7%9D-%D7%9E%D7%97%D7%95%D7%96%D7%99%D7%99%D7%9D'
 swap('  <button id="tocBtn">תוכן העניינים</button>',
      '  <a class="navlink" href="' + PROJECTS + '" target="_blank" rel="noopener">המיזמים המחוזיים</a>\n  <button id="tocBtn">תוכן העניינים</button>')
-swap('</style>', '.navbar .navlink{font:700 12px var(--lm-font);border:1px solid var(--lm-orange);background:var(--lm-orange);color:var(--lm-ink);border-radius:6px;padding:3px 8px;text-decoration:none;white-space:nowrap}\n.navbar .navlink:hover{filter:brightness(.95)}\n</style>')
+swap('</style>', '.navbar .navlink{font:700 12px var(--lm-font);border:2px solid var(--lm-orange);background:#fff;color:var(--lm-orange);border-radius:6px;padding:3px 8px;text-decoration:none;white-space:nowrap}\n.navbar .navlink:hover{background:var(--lm-orange);color:#fff}\n</style>')
 
 # מפגש 2: שני סוגי שקפים נוספים מתוך מצגות Vids של המרתון. הסיור בדף הפתיחה (guide) וטבלת הקרדיטים (credits)
 swap('var CLS = {', '''R.guide=function(s){return head(s)+'<p class="lede">'+s.howto+'</p><div class="gd"><img src="'+GUIDE_IMG+'" alt="">'+
