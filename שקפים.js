@@ -51,9 +51,15 @@ var EX = {
  seq:{imgs:[], prompts:[
   ['פרומפט לתמונה','תמונה אחת ב-4 חלקים, רצף של [הנושא]: בכל חלק [מה משתנה]. סגנון: [הסגנון].'],
   ['פרומפט להנפשה','הנפש את הסטוריבורד לסרטון אחד: חלק אחרי חלק, לפי הסדר.']]},
+ song:{imgs:[], title:'רעיון נוסף: שיר ברצף', prompts:[
+  ['איך','בוחרים שיר, ומבקשים תמונה לכל 2 שורות. למשל: "כמו צמח בר".'],
+  ['פרומפט לתמונה',['זה השיר: [מדביקים את השיר]','צור תמונה אחת מחולקת לחלקים שווים: חלק לכל 2 שורות של השיר, לפי הסדר.','אותה דמות ואותו סגנון בכל החלקים. סגנון: [למשל איור בצבעי מים].','בלי טקסט בתמונה.'].join(String.fromCharCode(10))],
+  ['פרומפט להנפשה','הנפש את הסטוריבורד לסרטון אחד: חלק אחרי חלק, לפי הסדר.']]},
  donut:{imgs:['media/סופגניה-1.jpg','media/סופגניה-2.jpg','media/סופגניה-3.jpg','media/סופגניה-4.jpg','media/סופגניה-5.jpg','media/סופגניה-6.jpg'], prompts:[]}
 };
 function eyeBtn(k){ return '<button class="eye" type="button" data-ex="'+k+'" aria-label="התמונות והפרומפט"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>'; }
+
+function bulbBtn(k){ return '<button class="eye" type="button" data-ex="'+k+'" aria-label="רעיון נוסף"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></button>'; }
 
 var IDEAS = [
  {title:'סטוריבורד ל-6 סצנות', desc:'', cols:[], prompt:P_STORY},
@@ -119,7 +125,7 @@ var SLIDES = [
  {kind:'flow', cls:'seq', hint:'רצף בתמונה אחת', eyebrow:'הנפשה', title:'רצף תמונות <span class="mark">בתמונה אחת</span>',
   boxes:[['פרומפט לתמונה','<div '+BOXTXT+'>תמונה אחת ב-4 חלקים: כריכה של תפריט קינוחים, ו-3 עמודים עם עוגה אחרת בכל עמוד. שחור וזהב, יוקרתי.</div>','',''],
          ['התמונה','<img src="media/תפריט.jpg" alt="התמונה עם כל העמודים" '+IMG+'>',eyeBtn('seq'),''],
-         ['פרומפט להנפשה','<div '+BOXTXT+'>הנפש את הסטוריבורד לסרטון אחד: קודם הכריכה, ואז עמוד אחרי עמוד.</div><video src="media/דוגמה-תפריט.mp4" poster="media/דוגמה-תפריט.jpg" controls loop playsinline style="display:block;width:100%;max-height:260px;margin-top:18px;border-radius:8px;background:#000"></video>','','']]},
+         ['פרומפט להנפשה','<div '+BOXTXT+'>הנפש את הסטוריבורד לסרטון אחד: קודם הכריכה, ואז עמוד אחרי עמוד.</div><video src="media/דוגמה-תפריט.mp4" poster="media/דוגמה-תפריט.jpg" controls loop playsinline style="display:block;width:100%;max-height:260px;margin-top:18px;border-radius:8px;background:#000"></video>',bulbBtn('song'),'']]},
 
  {kind:'steps', hint:'תמונה בודדת ב-Flow', num:'03', eyebrow:'מתמונה לווידאו', title:'הנפשה <span class="mark">ב-Flow</span>',
   steps:['נכנסים ל-Flow ופותחים פרויקט חדש',
