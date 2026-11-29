@@ -143,6 +143,12 @@ var SLIDES = [
          'כותבים מה קורה ביניהן, ואיך המצלמה זזה',
          'מורידים את הקטע']},
 
+ {kind:'checks', hint:'מה הרעיון', eyebrow:'כל אחד לעצמו', title:'מה <span class="mark">הרעיון?</span>',
+  items:['על מה הסרטון? משפט אחד',
+         'למי הוא מיועד?',
+         'מה רוצים שירגישו או ידעו בסוף?',
+         'איזה סגנון: מצויר, מציאותי, פלסטלינה...']},
+
  {kind:'cards', cols:1, hint:'יוצרים סטוריבורד', num:'05', eyebrow:'סטוריבורד', title:'יוצרים <span class="mark">סטוריבורד</span>',
   lede:'<span style="display:flex;gap:70px;align-items:flex-start;margin-top:-20px"><span style="flex:1;font-size:44px;line-height:1.5"><b style="color:var(--lm-blue-deep)">מה זה סטוריבורד?</b><br>סטוריבורד הוא תסריט מצויר של הסרט: סדרה של ציורים קטנים, אחד לכל סצנה, עם הסבר קצר מתחת לכל ציור. הוא נולד בעולם הקולנוע והאנימציה, באולפני דיסני בשנות ה-30, וגם היום מתכננים בעזרתו סרטים, פרסומות וסרטוני אנימציה. כך רואים את כל הסרט לפני שמתחילים לייצר, ומתקנים על הנייר ולא בעבודה עצמה.<br><br><b>אצלנו הסטוריבורד הוא טבלה: לכל סצנה מה רואים, זווית צילום וקריינות.</b></span><img class="zoomable" data-full="media/סטוריבורד-גדול.jpg" src="media/סטוריבורד-קטן.png?v=2" alt="לוח סטוריבורד" style="cursor:zoom-in;height:700px;flex:0 0 auto;transform:translateY(-60px) rotate(-4deg);filter:drop-shadow(18px 22px 26px rgba(0,0,0,.28));margin-left:-260px"></span>',
   items:[]},
