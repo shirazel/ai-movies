@@ -208,6 +208,10 @@ document.addEventListener('click',function(e){
 # שקף הסיום: בלי הכפתור "שאלות? כתבו לי בווטסאפ"
 swap("""'<a class="cta" href="https://wa.me/972523930628" target="_blank" rel="noopener">שאלות? כתבו לי בווטסאפ</a>'+""", "''+")
 
+# שקף המנחה: כפתור בלי קישור (כתובת ריקה) מוצג כטקסט בלבד
+swap("""groups.map(function(g){return '<div class="ray"><i></i><a href="'+g[1]+'" target="_blank" rel="noopener">'""",
+     """groups.map(function(g){return '<div class="ray"><i></i>'+(g[1]?'<a href="'+g[1]+'" target="_blank" rel="noopener">':'<a style="cursor:default">')""")
+
 # רשימות סימון בכתב גדול גם במפגש 1 (כמו במפגש 2)
 if PART == '1':
     swap('</style>', '.checks li{font-size:54px;margin-bottom:14px}\n</style>')
