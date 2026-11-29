@@ -205,6 +205,9 @@ document.addEventListener('click',function(e){
 </body>''')
 
 
+# שקף הסיום: בלי הכפתור "שאלות? כתבו לי בווטסאפ"
+swap("""'<a class="cta" href="https://wa.me/972523930628" target="_blank" rel="noopener">שאלות? כתבו לי בווטסאפ</a>'+""", "''+")
+
 # רשימות סימון בכתב גדול גם במפגש 1 (כמו במפגש 2)
 if PART == '1':
     swap('</style>', '.checks li{font-size:54px;margin-bottom:14px}\n</style>')
