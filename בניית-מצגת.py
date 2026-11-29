@@ -146,7 +146,12 @@ swap("<p class=\"lede\">יום שני, 23.11, 20:00. מגיליון לפוסטר
 swap('var CLS = {', '''R.guide=function(s){return head(s)+'<p class="lede">'+s.howto+'</p><div class="gd"><img src="'+GUIDE_IMG+'" alt="">'+
   GUIDE.map(function(g,i){return '<button type="button" class="gd-z" style="'+g.z+'" data-g="'+i+'"></button>'}).join('')+
   GUIDE.map(function(g,i){return '<div class="gd-pop" data-p="'+i+'" style="'+g.pop+'"><span class="gd-tag'+(g.isNew?' new':'')+'">'+g.tag+'</span><h4>'+g.title+'</h4><p>'+g.text+'</p></div>'}).join('')+'</div>'};
-R.stepvid=function(s){return head(s)+'<div class="sv"><ol class="steps">'+s.steps.map(function(i){return '<li><div>'+i+'</div></li>'}).join('')+'</ol>'+
+R.stepvid=function(s){
+  // סרטון מקומי (mp4) משמאל, וצילום המסך עובר מתחת לשלבים
+  if(s.mp4) return head(s)+'<div class="sv"><div><ol class="steps">'+s.steps.map(function(i){return '<li><div>'+i+'</div></li>'}).join('')+'</ol>'+
+    (s.img?'<img class="zoomable sv-shot" src="'+s.img+'" alt="">':'')+'</div>'+
+    '<div class="sv-v"><video src="'+s.mp4+'" controls playsinline></video></div></div>';
+  return head(s)+'<div class="sv"><ol class="steps">'+s.steps.map(function(i){return '<li><div>'+i+'</div></li>'}).join('')+'</ol>'+
   '<div class="sv-v">'+(s.img?'<img class="zoomable" src="'+s.img+'" alt="" style="display:block;width:100%;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.15);cursor:zoom-in">':'<iframe src="'+s.video+'" allowfullscreen allow="fullscreen" loading="lazy"></iframe>')+(s.editUrl?'<a class="sv-link" href="'+s.editUrl+'" target="_blank" rel="noopener">לצפייה בעריכה ב-Vids</a>':'')+'</div></div>'};
 R.credits=function(s){return head(s)+lede(s)+'<table class="cred"><tr><th></th>'+s.columns.map(function(c){return '<th><b>'+c[0]+'</b><small>'+c[1]+'</small></th>'}).join('')+'</tr>'+
   s.rows.map(function(r){return '<tr><th>'+r[0]+'</th>'+r[1].map(function(v){return '<td>'+v+'</td>'}).join('')+'</tr>'}).join('')+'</table><p class="cred-foot">'+s.foot+'</p>'};
@@ -176,6 +181,8 @@ if PART == '2':
 .sv{display:grid;grid-template-columns:1fr 760px;gap:60px;align-items:start;margin-top:20px}
 .sv .steps li{font-size:44px}
 .sv-v iframe{display:block;width:100%;height:430px;border:0;border-radius:16px;background:#000}
+.sv-v video{display:block;width:100%;max-height:600px;border-radius:16px;background:#000}
+.sv-shot{display:block;max-height:230px;max-width:100%;margin-top:18px;margin-right:auto;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.15);cursor:zoom-in}
 .sv-link{display:inline-block;margin-top:16px;font-size:30px;font-weight:700;color:var(--lm-blue-deep)}
 .iv .trio .arrow{visibility:visible}
 .iv .trio iframe,.iv .trio img{height:470px!important}
