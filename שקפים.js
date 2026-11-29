@@ -41,15 +41,15 @@ var P_EDIT = [
 /* ===== כפתור העין בשקפי הדוגמאות: התמונות של כל סרטון (הפרומפטים יבואו בשקפי הנושא עצמו) =====
    התמונות בתיקייה תמונות-דוגמאות. דוגמה בלי תמונות ובלי פרומפט לא מקבלת כפתור. */
 var EX = {
- clapper:{imgs:['תמונות-דוגמאות/קלאפר.jpg'], prompts:[]},
- menu:{imgs:['תמונות-דוגמאות/תפריט.jpg'], prompts:[]},
+ clapper:{imgs:['media/קלאפר.jpg'], prompts:[]},
+ menu:{imgs:['media/תפריט.jpg'], prompts:[]},
  angles:{imgs:[], prompts:[], title:'זוויות צילום',
-  cards:[['שוט רחב','פתיחה. איפה אנחנו','תמונות-דוגמאות/זווית-1.jpg'],['שוט בינוני','הדמות עושה משהו','תמונות-דוגמאות/זווית-2.jpg'],['תקריב','רגש, פנים','תמונות-דוגמאות/זווית-3.jpg'],
-         ['פרט קרוב','חפץ חשוב','תמונות-דוגמאות/זווית-4.jpg'],['מלמעלה','הדמות קטנה, אבודה','תמונות-דוגמאות/זווית-5.jpg'],['מלמטה','הדמות חזקה, מרשימה','תמונות-דוגמאות/זווית-6.jpg']]},
+  cards:[['שוט רחב','פתיחה. איפה אנחנו','media/זווית-1.jpg'],['שוט בינוני','הדמות עושה משהו','media/זווית-2.jpg'],['תקריב','רגש, פנים','media/זווית-3.jpg'],
+         ['פרט קרוב','חפץ חשוב','media/זווית-4.jpg'],['מלמעלה','הדמות קטנה, אבודה','media/זווית-5.jpg'],['מלמטה','הדמות חזקה, מרשימה','media/זווית-6.jpg']]},
  seq:{imgs:[], prompts:[
   ['פרומפט לתמונה','תמונה אחת ב-4 חלקים, רצף של [הנושא]: בכל חלק [מה משתנה]. סגנון: [הסגנון].'],
   ['פרומפט להנפשה','הנפש את הסטוריבורד לסרטון אחד: חלק אחרי חלק, לפי הסדר.']]},
- donut:{imgs:['תמונות-דוגמאות/סופגניה-1.jpg','תמונות-דוגמאות/סופגניה-2.jpg','תמונות-דוגמאות/סופגניה-3.jpg','תמונות-דוגמאות/סופגניה-4.jpg','תמונות-דוגמאות/סופגניה-5.jpg','תמונות-דוגמאות/סופגניה-6.jpg'], prompts:[]}
+ donut:{imgs:['media/סופגניה-1.jpg','media/סופגניה-2.jpg','media/סופגניה-3.jpg','media/סופגניה-4.jpg','media/סופגניה-5.jpg','media/סופגניה-6.jpg'], prompts:[]}
 };
 function eyeBtn(k){ return '<button class="eye" type="button" data-ex="'+k+'" aria-label="התמונות והפרומפט"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>'; }
 
@@ -83,11 +83,11 @@ var SLIDES = [
          ['סיפור עם דמות','<div '+BOXTXT+'>סצנה אחרי סצנה<br>דמות שחוזרת<br>התחלה, אמצע וסוף</div>','','']]},
 
  {kind:'flow', cls:'ex', hint:'דוגמאות', eyebrow:'סוגי סרטונים', title:'ככה זה <span class="mark">נראה</span>',
-  boxes:[['תמונה שמתעוררת לחיים','<video src="שער.mp4" poster="שער.jpg" controls loop playsinline></video>',eyeBtn('clapper'),''],
-         ['סרטון מצגת','<video src="דוגמה-תפריט.mp4" poster="דוגמה-תפריט.jpg" controls loop playsinline></video>',eyeBtn('menu'),'']]},
+  boxes:[['תמונה שמתעוררת לחיים','<video src="media/שער.mp4" poster="media/שער.jpg" controls loop playsinline></video>',eyeBtn('clapper'),''],
+         ['סרטון מצגת','<video src="media/דוגמה-תפריט.mp4" poster="media/דוגמה-תפריט.jpg" controls loop playsinline></video>',eyeBtn('menu'),'']]},
 
  {kind:'flow', cls:'ex', hint:'דוגמאות 2', eyebrow:'סוגי סרטונים', title:'ככה זה <span class="mark">נראה</span>',
-  boxes:[['עלילה זורמת','<video src="דוגמה-סופגניה-בלי-כותרת.mp4" poster="תמונות-דוגמאות/סופגניה-1.jpg" controls loop playsinline></video>',eyeBtn('donut'),''],
+  boxes:[['עלילה זורמת','<video src="media/דוגמה-סופגניה-בלי-כותרת.mp4" poster="media/סופגניה-1.jpg" controls loop playsinline></video>',eyeBtn('donut'),''],
          ['סרט עלילתי','<iframe src="https://www.canva.com/design/DAHIJ1yyG-0/5LyOaDQmu7BBAWNodKU06A/watch?embed" allowfullscreen allow="fullscreen" loading="lazy"></iframe>','','']]},
 
  {kind:'steps', hint:'מטקסט לווידאו', num:'02', eyebrow:'ב-Canva', title:'מטקסט <span class="mark">לווידאו</span>',
@@ -98,7 +98,7 @@ var SLIDES = [
          'שומרים כ-MP4']},
 
  {kind:'flow', cls:'ex one', hint:'דוגמה מטקסט', eyebrow:'ב-Canva', title:'מטקסט <span class="mark">לווידאו</span>',
-  boxes:[['ילדה בירושלים','<video src="ילדה בירושלים.mp4" poster="תמונות-דוגמאות/ירושלים.jpg" controls loop playsinline></video>','"ילדה הולכת ברחוב יפו בירושלים ואוכלת גלידה"','']]},
+  boxes:[['ילדה בירושלים','<video src="media/ילדה בירושלים.mp4" poster="media/ירושלים.jpg" controls loop playsinline></video>','"ילדה הולכת ברחוב יפו בירושלים ואוכלת גלידה"','']]},
 
  {kind:'steps', hint:'תמונה מעניינת', num:'03', eyebrow:'מתמונה לווידאו', title:'יוצרים תמונה <span class="mark">מעניינת</span>',
   steps:['פותחים ChatGPT',
@@ -114,8 +114,8 @@ var SLIDES = [
 
  {kind:'flow', cls:'seq', hint:'רצף בתמונה אחת', eyebrow:'הנפשה', title:'רצף תמונות <span class="mark">בתמונה אחת</span>',
   boxes:[['פרומפט לתמונה','<div '+BOXTXT+'>תמונה אחת ב-4 חלקים: כריכה של תפריט קינוחים, ו-3 עמודים עם עוגה אחרת בכל עמוד. שחור וזהב, יוקרתי.</div>','',''],
-         ['התמונה','<img src="תמונות-דוגמאות/תפריט.jpg" alt="התמונה עם כל העמודים" '+IMG+'>',eyeBtn('seq'),''],
-         ['פרומפט להנפשה','<div '+BOXTXT+'>הנפש את הסטוריבורד לסרטון אחד: קודם הכריכה, ואז עמוד אחרי עמוד.</div><video src="דוגמה-תפריט.mp4" poster="דוגמה-תפריט.jpg" controls loop playsinline style="display:block;width:100%;max-height:260px;margin-top:18px;border-radius:8px;background:#000"></video>','','']]},
+         ['התמונה','<img src="media/תפריט.jpg" alt="התמונה עם כל העמודים" '+IMG+'>',eyeBtn('seq'),''],
+         ['פרומפט להנפשה','<div '+BOXTXT+'>הנפש את הסטוריבורד לסרטון אחד: קודם הכריכה, ואז עמוד אחרי עמוד.</div><video src="media/דוגמה-תפריט.mp4" poster="media/דוגמה-תפריט.jpg" controls loop playsinline style="display:block;width:100%;max-height:260px;margin-top:18px;border-radius:8px;background:#000"></video>','','']]},
 
  {kind:'steps', hint:'תמונה בודדת ב-Flow', num:'03', eyebrow:'מתמונה לווידאו', title:'הנפשה <span class="mark">ב-Flow</span>',
   steps:['נכנסים ל-Flow ופותחים פרויקט חדש',
@@ -132,7 +132,7 @@ var SLIDES = [
          'מורידים את הקטע']},
 
  {kind:'cards', cols:1, hint:'יוצרים סטוריבורד', num:'05', eyebrow:'סטוריבורד', title:'יוצרים <span class="mark">סטוריבורד</span>',
-  lede:'<span style="display:flex;gap:70px;align-items:flex-start;margin-top:-20px"><span style="flex:1;font-size:44px;line-height:1.5"><b style="color:var(--lm-blue-deep)">מה זה סטוריבורד?</b><br>סטוריבורד הוא תסריט מצויר של הסרט: סדרה של ציורים קטנים, אחד לכל סצנה, עם הסבר קצר מתחת לכל ציור. הוא נולד בעולם הקולנוע והאנימציה, באולפני דיסני בשנות ה-30, וגם היום מתכננים בעזרתו סרטים, פרסומות וסרטוני אנימציה. כך רואים את כל הסרט לפני שמתחילים לייצר, ומתקנים על הנייר ולא בעבודה עצמה.<br><br><b>אצלנו הסטוריבורד הוא טבלה: לכל סצנה מה רואים, זווית צילום וקריינות.</b></span><img class="zoomable" data-full="תמונות-דוגמאות/סטוריבורד-גדול.jpg" src="תמונות-דוגמאות/סטוריבורד-קטן.png?v=2" alt="לוח סטוריבורד" style="cursor:zoom-in;height:700px;flex:0 0 auto;transform:translateY(-60px) rotate(-4deg);filter:drop-shadow(18px 22px 26px rgba(0,0,0,.28));margin-left:-260px"></span>',
+  lede:'<span style="display:flex;gap:70px;align-items:flex-start;margin-top:-20px"><span style="flex:1;font-size:44px;line-height:1.5"><b style="color:var(--lm-blue-deep)">מה זה סטוריבורד?</b><br>סטוריבורד הוא תסריט מצויר של הסרט: סדרה של ציורים קטנים, אחד לכל סצנה, עם הסבר קצר מתחת לכל ציור. הוא נולד בעולם הקולנוע והאנימציה, באולפני דיסני בשנות ה-30, וגם היום מתכננים בעזרתו סרטים, פרסומות וסרטוני אנימציה. כך רואים את כל הסרט לפני שמתחילים לייצר, ומתקנים על הנייר ולא בעבודה עצמה.<br><br><b>אצלנו הסטוריבורד הוא טבלה: לכל סצנה מה רואים, זווית צילום וקריינות.</b></span><img class="zoomable" data-full="media/סטוריבורד-גדול.jpg" src="media/סטוריבורד-קטן.png?v=2" alt="לוח סטוריבורד" style="cursor:zoom-in;height:700px;flex:0 0 auto;transform:translateY(-60px) rotate(-4deg);filter:drop-shadow(18px 22px 26px rgba(0,0,0,.28));margin-left:-260px"></span>',
   items:[]},
 
  {kind:'prompt', hint:'סטוריבורד', num:'05', eyebrow:'סטוריבורד, חלק א', title:'בונים <span class="mark">סטוריבורד</span>',

@@ -11,7 +11,7 @@ DATA = os.path.join(HERE, 'שקפים.js' if PART == '1' else 'שקפים-2.js')
 # שמות באנגלית, כדי שהקישורים ב-GitHub Pages יהיו באנגלית
 OUT = os.path.join(HERE, 'lesson-1.html' if PART == '1' else 'lesson-2.html')
 
-HERO = 'data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(HERE, 'שער.jpg'), 'rb').read()).decode()
+HERO = 'data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(HERE, 'media', 'שער.jpg'), 'rb').read()).decode()
 
 lines = open(SRC, encoding='utf-8').read().split('\n')
 start = next(i for i, l in enumerate(lines) if l.startswith('var RECORDING'))
@@ -36,11 +36,11 @@ else:
          "<h1>מקטעים <span class=\"mark\">לסרטון</span></h1><div class=\"part2\">מפגש 2: עריכה ב-Google Vids</div>")
     swap("<p class=\"sub\">האתר כותב לגיליון: טופס הרשמה בתוך הקטלוג, וסקריפט ראשון שמדביקים בעצמכם.</p>",
          "<p class=\"sub\">מחברים את הקטעים, משדרגים עם Omni, מוזיקה וטקסט, ומייצאים סרטון מוכן.</p>")
-# השער: סרטון הקלאפר (שער.mp4), והתמונה הראשונה שלו (שער.jpg) מאחוריו עד שהוא נטען.
+# השער: סרטון הקלאפר (media/שער.mp4), והתמונה הראשונה שלו (media/שער.jpg) מאחוריו עד שהוא נטען.
 # הסרטון מתנגן פעם אחת בכל כניסה לשקף הפתיחה.
-HERO_HTML = ('<div class="pic" style="background-image:url(' + HERO + ')"><video src="שער.mp4" autoplay muted playsinline></video></div>' if PART == '1'
+HERO_HTML = ('<div class="pic" style="background-image:url(' + HERO + ')"><video src="media/שער.mp4" autoplay muted playsinline></video></div>' if PART == '1'
              # מפגש 2: הילדה מחבקת את הלוגו של Vids
-             else '<div class="pic" style="background-image:url(תמונות-דוגמאות/ילדה%20מחבקת%20אייקון%20וידאו%20בשקיעה.png);background-position:center 30%"></div>')
+             else '<div class="pic" style="background-image:url(media/ילדה%20מחבקת%20אייקון%20וידאו%20בשקיעה.png);background-position:center 30%"></div>')
 html, n = re.subn(r'<div class="pic" style="background-image:url\(data:image/jpeg;base64,[^)]*\)"></div>',
                   lambda m: HERO_HTML, html, count=1)
 assert n == 1, 'לא נמצאה תמונת הפתיחה'

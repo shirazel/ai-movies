@@ -1,16 +1,16 @@
-# בונה את "דוגמה - זוויות צילום.mp4": כותרת פתיחה, ואז 6 זוויות צילום, כל אחת עם תמונה בתנועה עדינה,
+# בונה את "media/דוגמה - זוויות צילום.mp4": כותרת פתיחה, ואז 6 זוויות צילום, כל אחת עם תמונה בתנועה עדינה,
 # שם הזווית והסבר קצר, מעבר רך ביניהן ומוזיקה ברקע.
-# התמונות של הזוויות: תמונות-דוגמאות/זווית-1..6.jpg. הטקסטים: קבצי PNG (נוצרו בגופן Heebo).
+# התמונות של הזוויות: media/זווית-1..6.jpg. הטקסטים: קבצי PNG (נוצרו בגופן Heebo).
 # שימוש: python סרטון-זוויות-צילום.py <תיקיית הטקסטים> <קובץ מוזיקה>
 # כל קטע נבנה לבד (כדי לא לחנוק את הזיכרון), ואז מחברים את הקטעים עם מעבר רך ומוזיקה.
 import os, subprocess, sys, imageio_ffmpeg
 
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 HERE = os.path.dirname(os.path.abspath(__file__))
-IMG = os.path.join(HERE, 'תמונות-דוגמאות')
+IMG = os.path.join(HERE, 'media')
 TXT = sys.argv[1]
 MUSIC = sys.argv[2]
-OUT = os.path.join(HERE, 'דוגמה - זוויות צילום.mp4')
+OUT = os.path.join(HERE, 'media', 'דוגמה - זוויות צילום.mp4')
 TMP = os.path.join(TXT, 'parts')
 os.makedirs(TMP, exist_ok=True)
 

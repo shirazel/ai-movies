@@ -20,7 +20,7 @@ var EX = {};
 function eyeBtn(k){ return ''; }
 
 /* ===== הסיור בדף הפתיחה של Vids: אזורים בתמונה, ולכל אזור הסבר שקופץ בלחיצה ===== */
-var GUIDE_IMG = 'תמונות-דוגמאות/vids-מסך-פתיחה.png';
+var GUIDE_IMG = 'media/vids-מסך-פתיחה.png';
 var GUIDE = [
  {z:'left:56.5%;top:12.8%;width:8.8%;height:7%', pop:'left:56.5%;top:22%', tag:'פורמט הסרטון', title:'ריבוע / לאורך / לרוחב',
   text:'קובעים את יחס הגובה־רוחב של הסרטון לפי היעד, <b>לרוחב</b> ליוטיוב ולמסכי מקרן, <b>לאורך</b> לסטורי או רילס, <b>ריבוע</b> לפיד ברשתות. שווה לבחור לפני שמתחילים, כדי שלא יהיה צורך לחתוך אחר כך.'},
@@ -83,7 +83,7 @@ var SLIDES = [
 
  {kind:'flow', cls:'ex iv', hint:'מתמונה לסרטון', eyebrow:'דוגמה', title:'מתמונה <span class="mark">לסרטון</span>',
   lede:'מתחילים מתמונה סטטית, וגוגל וידס הופכת אותה לסרטון קצר ותנועתי.',
-  boxes:[['התמונה','<img src="תמונות-דוגמאות/vids-גרנולה.jpg" alt="" style="display:block;width:100%;height:540px;object-fit:contain;background:#000">','',''],
+  boxes:[['התמונה','<img src="media/vids-גרנולה.jpg" alt="" style="display:block;width:100%;height:540px;object-fit:contain;background:#000">','',''],
          ['הסרטון','<iframe src="https://www.youtube.com/embed/Qpa-8F-dX7M?rel=0" allowfullscreen allow="fullscreen" loading="lazy"></iframe>','','']]},
 
  {kind:'checks', hint:'עריכה עם Omni', num:'05', eyebrow:'שלב חמישי', title:'עריכה <span class="mark">עם Omni</span>',
@@ -93,7 +93,7 @@ var SLIDES = [
          'מוסיפים תמונות רפרנס או אווטאר',
          'ניתן להאריך קטע שנוצר ב-AI ולהוסיף פעולה']},
 
- {kind:'stepvid', img:'תמונות-דוגמאות/vids-avatar.png', mp4:'אוואטר.mp4', hint:'הוספת אווטאר', num:'06', eyebrow:'שלב שישי', title:'הוספת <span class="mark">אווטאר</span>',
+ {kind:'stepvid', img:'media/vids-avatar.png', mp4:'media/אוואטר.mp4', hint:'הוספת אווטאר', num:'06', eyebrow:'שלב שישי', title:'הוספת <span class="mark">אווטאר</span>',
   steps:['פותחים את Omni, בלשונית יצירה',
          'מוסיפים תמונה של הדמות, ואם רוצים עוד תמונות',
          'כותבים מה הדמות עושה ומה היא אומרת, ומתייגים את התמונות עם @',
@@ -149,7 +149,7 @@ var SLIDES = [
          'מדייקים: זמנים, גודל כתב, מיקום'], note:''},
 
  {kind:'flow', cls:'ex one', hint:'דוגמה מקלוד', eyebrow:'עריכה בקלוד', title:'ככה זה <span class="mark">נראה</span>',
-  boxes:[['זוויות צילום, נוצר בקלוד','<video src="דוגמה - זוויות צילום.mp4" controls playsinline></video>','','']]},
+  boxes:[['זוויות צילום, נוצר בקלוד','<video src="media/דוגמה - זוויות צילום.mp4" controls playsinline></video>','','']]},
 
  {kind:'checks', hint:'תרגול', eyebrow:'תרגול', title:'עכשיו <span class="mark">אתם</span>',
   items:['חברו את קטעי הסצנות לסרטון אחד',
