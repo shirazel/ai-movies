@@ -3,7 +3,7 @@
    על המנוע והעיצוב של מצגות נובמבר. */
 var RECORDING = '';
 var NOTEBOOK = '';
-var FORM_LINK = '', QR_SVG = '', SHEET_LINK = '';
+var FORM_LINK = 'https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s', QR_SVG = '', SHEET_LINK = 'https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s';
 var CODES = [];
 var READY_SCRIPT = '';
 
@@ -167,6 +167,9 @@ var SLIDES = [
   steps:['לכל סצנה בוחרים טכניקה: תמונה אחת ב-Canva או ב-Flow, התחלה וסוף <span style="white-space:nowrap">ב-Flow</span>',
          'מעתיקים מהטבלה את הפרומפט להנפשה',
          'שומרים כל קטע כ-MP4']},
+
+ {kind:'wall', hint:'משתפים בפדלט', eyebrow:'משתפים', title:'מעלים את <span class="mark">התוצרים</span>',
+  lede:'סורקים את הקוד, ומעלים לפדלט את מה שיצרתם.'},
 
  {kind:'end', hint:'סיום'},
 

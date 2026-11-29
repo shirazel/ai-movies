@@ -204,5 +204,11 @@ document.addEventListener('click',function(e){
 </script>
 </body>''')
 
+
+# פדלט התוצרים: קוד QR (media/padlet-qr.svg) ושינוי הטקסטים של שקופית הטופס
+QR = open(os.path.join(HERE, 'media', 'padlet-qr.svg'), encoding='utf-8').read().strip()
+swap("QR_SVG = ''", "QR_SVG = '" + QR + "'")
+swap("סורקים ונכנסים לטופס", "סורקים ונכנסים לפדלט")
+swap(">הצגת הגיליון<", ">פתיחת הפדלט<")
 open(OUT, 'w', encoding='utf-8').write(html)
 print('built', len(html))
