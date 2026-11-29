@@ -74,7 +74,7 @@ var SLIDES = [
  {kind:'agenda', cls:'soft', hint:'סדר היום', eyebrow:'על סדר היום', title:'מה נעשה היום',
   grid:[['01','סוגי סרטונים'],['02','מטקסט לווידאו'],['03','מתמונה לווידאו'],['04','התחלה וסוף ב-Flow'],['05','סטוריבורד'],['06','דמות ומקום'],['07','תמונות לסצנות'],['08','מנפישים את הסצנות']]},
 
- {kind:'moment', cls:'teal', hint:'מפגש 1', title:'<div style="font-size:44px;font-weight:800;color:var(--lm-blue-deep);margin-bottom:10px">מפגש 1</div>מרעיון <span class="mark">לקטעים</span>',
+ {kind:'moment', cls:'teal', hint:'מפגש 1', title:'<div style="font-size:44px;font-weight:800;color:var(--lm-blue-deep);margin-bottom:10px">מפגש 1</div>בואו נעשה מזה <span class="mark">סרט...</span>',
   beats:[['1','טכניקות'],['2','סטוריבורד'],['3','תמונות לסצנות']]},
 
  {kind:'flow', hint:'סוגי סרטונים', num:'01', eyebrow:'מה נעשה', title:'סוגי <span class="mark">סרטונים</span>',
