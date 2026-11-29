@@ -8,7 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SRC = os.path.join(ROOT, 'סדנאות נובמבר', 'סדנה 2 - טפסים ואוטומציות', 'מצגת-סדנה-2.html')
 DATA = os.path.join(HERE, 'שקפים.js' if PART == '1' else 'שקפים-2.js')
-OUT = os.path.join(HERE, 'מצגת-סרטונים.html' if PART == '1' else 'מצגת-מפגש-2.html')
+# שמות באנגלית, כדי שהקישורים ב-GitHub Pages יהיו באנגלית
+OUT = os.path.join(HERE, 'lesson-1.html' if PART == '1' else 'lesson-2.html')
 
 HERO = 'data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(HERE, 'שער.jpg'), 'rb').read()).decode()
 
