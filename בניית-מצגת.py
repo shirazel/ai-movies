@@ -205,10 +205,16 @@ document.addEventListener('click',function(e){
 </body>''')
 
 
-# פדלט התוצרים: קוד QR (media/padlet-qr.svg) ושינוי הטקסטים של שקופית הטופס
-QR = open(os.path.join(HERE, 'media', 'padlet-qr.svg'), encoding='utf-8').read().strip()
-swap("QR_SVG = ''", "QR_SVG = '" + QR + "'")
-swap("סורקים ונכנסים לטופס", "סורקים ונכנסים לפדלט")
-swap(">הצגת הגיליון<", ">פתיחת הפדלט<")
+# כפתור פדלט קבוע בסרגל התחתון, עם חללית קטנה. לחיצה פותחת את הפדלט.
+PADLET = 'https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s'
+ROCKET = ('<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+          '<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>'
+          '<path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>'
+          '<path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>')
+swap('  <button id="tocBtn">תוכן העניינים</button>',
+     '  <a class="navlink padbtn" href="' + PADLET + '" target="_blank" rel="noopener">' + ROCKET + 'פדלט התוצרים</a>
+  <button id="tocBtn">תוכן העניינים</button>')
+swap('</style>', '.navbar .padbtn{display:inline-flex;align-items:center;gap:5px}
+</style>')
 open(OUT, 'w', encoding='utf-8').write(html)
 print('built', len(html))

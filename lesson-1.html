@@ -339,6 +339,14 @@ h3{font-size:40px;font-weight:700;color:var(--lm-blue-deep)}
 .seq .trio video{width:100%;max-height:430px;object-fit:contain;background:#000}
 .navbar .navlink{font:700 12px var(--lm-font);border:2px solid var(--lm-orange);background:#fff;color:var(--lm-orange);border-radius:6px;padding:3px 8px;text-decoration:none;white-space:nowrap}
 .navbar .navlink:hover{background:var(--lm-orange);color:#fff}
+.navbar .padbtn{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+#padPop{position:fixed;bottom:calc(var(--bar) + 10px);left:18px;z-index:30;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:16px;width:250px;text-align:center;display:none}
+#padPop.open{display:block}
+#padPop svg{width:210px;height:210px;display:block;margin:0 auto}
+#padPop b{display:block;font-size:17px;color:var(--lm-ink);margin:6px 0 10px}
+#padPop a,#padPop button{display:block;width:100%;box-sizing:border-box;font:700 14px var(--lm-font);border-radius:8px;padding:7px;margin-top:6px;cursor:pointer;text-decoration:none}
+#padPop a{background:var(--lm-orange);color:#fff;border:2px solid var(--lm-orange)}
+#padPop button{background:#fff;color:var(--lm-orange);border:2px solid var(--lm-orange)}
 </style>
 </head>
 <body>
@@ -352,6 +360,7 @@ h3{font-size:40px;font-weight:700;color:var(--lm-blue-deep)}
   <span class="hint" id="hint"></span>
   <span class="sp"></span>
   <a class="navlink" href="https://sites.google.com/manhischools.org.il/tikshuv-yerushalmi/%D7%91%D7%99%D7%AA/%D7%9E%D7%99%D7%96%D7%9E%D7%99%D7%9D-%D7%9E%D7%97%D7%95%D7%96%D7%99%D7%99%D7%9D" target="_blank" rel="noopener">המיזמים המחוזיים</a>
+  <button class="navlink padbtn" id="padBtn" type="button"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>פדלט התוצרים</button>
   <button id="tocBtn">תוכן העניינים</button>
   <button id="menuBtn">שקפים</button>
   <button id="packBtn">חבילת פרומפטים</button>
@@ -778,5 +787,7 @@ show(cur);
  },true);
 })();
 </script>
+<div id="padPop"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="segno"><path class="qrline" stroke="#1f2d3d" d="M2 2.5h7m1 0h1m5 0h1m1 0h1m1 0h1m7 0h7m-33 1h1m5 0h1m1 0h5m4 0h4m5 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m1 0h1m4 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h3m3 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h4m2 0h2m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m6 0h2m2 0h2m1 0h1m2 0h1m2 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h4m6 0h1m2 0h2m-25 1h1m2 0h6m2 0h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m1 0h3m-33 1h2m1 0h2m2 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h2m4 0h3m-31 1h2m1 0h1m1 0h4m3 0h1m1 0h2m7 0h2m1 0h1m1 0h5m-33 1h1m1 0h1m2 0h1m3 0h3m2 0h1m1 0h2m1 0h1m3 0h1m3 0h1m2 0h1m-31 1h1m3 0h3m1 0h3m2 0h2m1 0h1m1 0h2m5 0h2m5 0h1m-29 1h2m1 0h2m2 0h1m1 0h1m2 0h1m4 0h3m5 0h1m-28 1h2m1 0h4m1 0h1m1 0h3m1 0h5m3 0h1m1 0h1m3 0h1m-31 1h2m2 0h2m1 0h4m1 0h4m2 0h3m1 0h1m1 0h2m2 0h3m1 0h1m-33 1h2m4 0h1m2 0h1m2 0h1m9 0h8m-30 1h3m1 0h1m2 0h2m3 0h1m2 0h1m1 0h4m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m-31 1h2m1 0h5m3 0h5m1 0h1m1 0h1m1 0h5m1 0h2m1 0h1m-33 1h1m1 0h1m2 0h1m1 0h1m4 0h3m1 0h1m1 0h1m3 0h1m2 0h1m2 0h3m1 0h1m-30 1h5m1 0h1m2 0h7m3 0h1m2 0h1m3 0h1m1 0h1m-32 1h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m2 0h1m3 0h3m1 0h4m-31 1h1m2 0h1m2 0h1m3 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h2m1 0h1m3 0h3m-33 1h1m3 0h2m3 0h1m2 0h1m1 0h1m1 0h2m5 0h2m2 0h1m2 0h2m-32 1h3m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m3 0h2m3 0h5m2 0h1m-24 1h3m4 0h2m3 0h2m2 0h1m3 0h1m1 0h2m-32 1h7m1 0h1m6 0h1m2 0h7m1 0h1m1 0h1m1 0h1m-31 1h1m5 0h1m1 0h2m1 0h5m2 0h1m4 0h2m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h4m2 0h1m4 0h1m2 0h7m3 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h3m2 0h2m1 0h1m1 0h2m1 0h2m1 0h1m2 0h3m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m2 0h3m2 0h3m1 0h6m-33 1h1m5 0h1m5 0h4m2 0h1m1 0h1m1 0h2m2 0h3m1 0h3m-33 1h7m1 0h3m3 0h4m5 0h2m2 0h2"/></svg><b>סורקים ונכנסים לפדלט</b><a href="https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s" target="_blank" rel="noopener">פתיחת הפדלט</a><button type="button" id="padCopy">העתקת הקישור לצ׳אט</button></div>
+<script>(function(){var p=document.getElementById("padPop"),L="https://padlet.com/shirarothz/padlet-s025x0sisu9j0csjg40s";document.getElementById("padBtn").addEventListener("click",function(e){e.stopPropagation();p.classList.toggle("open")});p.addEventListener("click",function(e){e.stopPropagation()});document.addEventListener("click",function(){p.classList.remove("open")});document.addEventListener("keydown",function(e){if(e.key==="Escape")p.classList.remove("open")});var c=document.getElementById("padCopy");c.addEventListener("click",function(){function d(){c.textContent="הקישור הועתק";setTimeout(function(){c.textContent="העתקת הקישור לצ׳אט"},1600)}if(navigator.clipboard){navigator.clipboard.writeText(L).then(d,function(){prompt("העתיקו את הקישור:",L)})}else{prompt("העתיקו את הקישור:",L)}})})();</script>
 </body>
 </html>
