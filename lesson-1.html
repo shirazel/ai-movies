@@ -379,6 +379,11 @@ var READY_SCRIPT = '';
 var IMG = 'style="display:block;max-width:100%;max-height:430px;margin:0 auto;border-radius:8px"';
 var BOXTXT = 'style="direction:rtl;text-align:right;font-size:30px;line-height:1.6"';
 
+var P_IDEA = [
+'אני רוצה להכין סרטון קצר, של כדקה, על [הנושא].',
+'עזור לי לגבש את הרעיון. שאל אותי שאלה אחת בכל פעם: על מה הסרטון, למי הוא מיועד, מה המסר, מי הדמות הראשית ואיזה סגנון.',
+'בסוף כתוב סיכום קצר: הרעיון במשפט אחד, קהל, מסר, דמות וסגנון.'].join('\n');
+
 var P_STORY = [
 'אני רוצה להכין סרטון קצר, של כדקה, על הפרויקט שלי. [מצורפים צילומי מסך מהפרויקט]',
 'שאל אותי כמה שאלות, ואז בנה איתי סטוריבורד בטבלה של 6 סצנות.',
@@ -433,6 +438,7 @@ function eyeBtn(k){ return '<button class="eye" type="button" data-ex="'+k+'" ar
 function bulbBtn(k){ return '<button class="eye" type="button" data-ex="'+k+'" aria-label="רעיון נוסף"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></button>'; }
 
 var IDEAS = [
+ {title:'גיבוש הרעיון', desc:'', cols:[], prompt:P_IDEA},
  {title:'סטוריבורד ל-6 סצנות', desc:'', cols:[], prompt:P_STORY},
  {title:'פרומפטים לסטוריבורד', desc:'', cols:[], prompt:P_STORY2},
  {title:'הדמות הראשית', desc:'', cols:[], prompt:P_CHARACTER},
@@ -517,6 +523,13 @@ var SLIDES = [
          'למי הוא מיועד?',
          'מה רוצים שירגישו או ידעו בסוף?',
          'איזה סגנון: מצויר, מציאותי, פלסטלינה...']},
+
+ {kind:'prompt', hint:'מגבשים את הרעיון', eyebrow:'לפני הסטוריבורד', title:'מגבשים <span class="mark">את הרעיון</span>',
+  label:'הפרומפט לגיבוש הרעיון', code:P_IDEA,
+  steps:['פותחים Gemini',
+         'מעתיקים את הפרומפט ומשלימים את הנושא',
+         'עונים על השאלות',
+         'שומרים את הסיכום, הוא הבסיס לסטוריבורד']},
 
  {kind:'cards', cols:1, hint:'יוצרים סטוריבורד', num:'05', eyebrow:'סטוריבורד', title:'יוצרים <span class="mark">סטוריבורד</span>',
   lede:'<span style="display:flex;gap:70px;align-items:flex-start;margin-top:-20px"><span style="flex:1;font-size:44px;line-height:1.5"><b style="color:var(--lm-blue-deep)">מה זה סטוריבורד?</b><br>סטוריבורד הוא תסריט מצויר של הסרט: סדרה של ציורים קטנים, אחד לכל סצנה, עם הסבר קצר מתחת לכל ציור. הוא נולד בעולם הקולנוע והאנימציה, באולפני דיסני בשנות ה-30, וגם היום מתכננים בעזרתו סרטים, פרסומות וסרטוני אנימציה. כך רואים את כל הסרט לפני שמתחילים לייצר, ומתקנים על הנייר ולא בעבודה עצמה.<br><br><b>אצלנו הסטוריבורד הוא טבלה: לכל סצנה מה רואים, זווית צילום וקריינות.</b></span><img class="zoomable" data-full="media/סטוריבורד-גדול.jpg" src="media/סטוריבורד-קטן.png?v=2" alt="לוח סטוריבורד" style="cursor:zoom-in;height:700px;flex:0 0 auto;transform:translateY(-60px) rotate(-4deg);filter:drop-shadow(18px 22px 26px rgba(0,0,0,.28));margin-left:-260px"></span>',
