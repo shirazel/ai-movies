@@ -168,7 +168,7 @@ var SLIDES = [
 
  {kind:'prompt', hint:'סטוריבורד', num:'05', eyebrow:'סטוריבורד, חלק א', title:'בונים <span class="mark">סטוריבורד</span>',
   label:'הפרומפט לסטוריבורד', code:P_STORY,
-  steps:['פותחים Gemini',
+  steps:['פותחים צ׳אט בינה מלאכותית (Gemini, ChatGPT, Claude)',
          'מצרפים צילומי מסך מהפרויקט, כמה שיותר',
          'עונים על השאלות שלו',
          'בודקים: בכל סצנה פעולה אחת'],
